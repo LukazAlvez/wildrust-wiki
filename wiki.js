@@ -107,10 +107,10 @@
 			const cols = perto => [
 				["Arma", a => lkItem(a.id)], ["Tier", a => a.tier, 1], ["Dano", a => n(a.dano) + (a.golpes && new Set(a.golpes).size > 1 ? `<div class="fraco">${a.golpes.join(", ")}</div>` : ""), 1],
 				["Contra máquinas", a => a.maquinas ? a.maquinas + "%" : "", 1], ["Alcance", a => a.alcance ? n(a.alcance) + " m" : "", 1],
-				...(perto ? [["Mãos", a => a.maos, 1], ["Fôlego", a => a.folego, 1]] : [["Tiros", a => a.pente || "", 1], ["Recarga", a => a.recarga ? n(a.recarga) + " s" : "", 1], ["Barulho", a => a.ruido === undefined ? "" : a.ruido ? a.ruido + " m" : "silenciosa", 1]]),
+				...(perto ? [["Mãos", a => a.maos, 1], ["Fôlego", a => a.folego, 1]] : [["Tiros", a => a.pente || "", 1], ["Recarga", a => a.recarga ? n(a.recarga) + " s" : "", 1], ["Chama inimigos", a => a.ruido === undefined ? "" : a.ruido ? a.ruido + " m" : "silenciosa", 1]]),
 				["Destaque", a => especiais(a).join(". ")],
 			];
-			return `<h1>Armas</h1><p>O tier vai de 1 (sucata) a 4 (voltaico). Balas e lâminas são fracas contra blindagem; marreta, maça e armas voltaicas são fortes. O barulho de um tiro atrai inimigos até a distância mostrada.</p>
+			return `<h1>Armas</h1><p>O tier vai de 1 (sucata) a 4 (voltaico). Balas e lâminas são fracas contra blindagem; marreta, maça e armas voltaicas são fortes. Um tiro só chama os inimigos que estão até a distância mostrada, mais ou menos o que cabe na tela; caça, pássaros e cavalos fogem de bem mais longe.</p>
 				<h2>Corpo a corpo</h2>${tabela(cols(true), W.armas.filter(a => !a.longe))}<h2>De longe</h2>${tabela(cols(false), W.armas.filter(a => a.longe))}
 				<h2>Munição e baterias</h2><ul class="grade">${W.itens.filter(i => i.grupo === "municao").map(cartao).join("")}</ul>`;
 		},
