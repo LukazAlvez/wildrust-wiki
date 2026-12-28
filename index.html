@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Wiki do jogo</title>
+<meta name="claude:search" content="Wiki do jogo de sobrevivência cooperativa. Reúne itens, armas, armaduras, receitas, construções, criaturas, bosses, regiões, missões, abrigos, árvore de circuitos, controles e história. Os números saem direto dos dados do jogo.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Saira+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+	<a class="marca" href="#inicio">Wiki do jogo</a>
+	<div class="busca">
+		<label class="oculto" for="busca">Buscar na wiki</label>
+		<input id="busca" type="search" placeholder="Buscar item, criatura ou assunto" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="achados">
+		<ul id="achados" role="listbox" hidden></ul>
+	</div>
+	<button id="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<div class="corpo">
+	<nav id="menu" aria-label="Seções da wiki"></nav>
+	<main id="conteudo" tabindex="-1"><p>Carregando a wiki.</p></main>
+</div>
+<script src="dados.js"></script>
+<script src="textos.js"></script>
+<script src="wiki.js"></script>
+</body>
+</html>
