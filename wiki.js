@@ -83,7 +83,7 @@
 	const MENU = [
 		["Começar", [["inicio", "Início"], ["historia", "História"], ["sobrevivencia", "Sobrevivência"], ["mata", "A mata"], ["horta", "Horta e cozinha"], ["roupas", "Roupas e mochilas"], ["controles", "Controles"], ["coop", "Jogar em grupo"]]],
 		["Equipamento", [["itens", "Itens"], ["armas", "Armas"], ["armaduras", "Armaduras"], ["receitas", "Receitas"], ["construcao", "Construção"]]],
-		["Mundo", [["regioes", "Regiões e lugares"], ["criaturas", "Criaturas"], ["saque", "Onde achar"], ["abrigos", "Abrigos"], ["cavalo", "Cavalo"], ["pickup", "Pickup elétrica"]]],
+		["Mundo", [["regioes", "Regiões e lugares"], ["criaturas", "Criaturas"], ["saque", "Onde achar"], ["abrigos", "Abrigos"], ["cavalo", "Cavalo"], ["pickup", "Pickup elétrica"], ["bote", "Bote a gasolina"]]],
 		["Vila", [["missoes", "Missões"], ["moradores", "Moradores"], ["loja", "Loja do Bento"]]],
 		["Personagem", [["circuitos", "Níveis e circuitos"], ["raridades", "Raridades e chips"]]],
 		["O projeto", [["novidades", "Novidades"], ["futuro", "Ainda não está no jogo"]]],
@@ -91,7 +91,7 @@
 	const SOBRE = {
 		historia: "A guerra, o abrigo e a noite da porta", sobrevivencia: "Fome, sede, fôlego, frio, radiação, peso e luz", mata: "Trechos da floresta, bichos e cogumelos", horta: "Plantar, regar, cercar e cozinhar na panela", roupas: "Sobretudos, poncho e roupa tática com bônus", itens: `${V.itens} itens, com onde achar e para que servem`, armas: "Dano, alcance, recarga e tiers",
 		armaduras: "Defesa, encaixes e módulos", receitas: `${V.receitas} receitas e todos os consertos`, construcao: "Peças da base e o que cada uma faz", regioes: "O mapa, os quatro biomas e os lugares", criaturas: `${V.criaturas} criaturas, com golpes e saque`,
-		saque: "O que sai de cada carro, cabana e baú", abrigos: "Andares, senhas e bosses", cavalo: "Confiança, doma, cela e galope", pickup: "Velocidade, carga e caçamba", missoes: "História principal e serviços", moradores: "Quem vive na vila", loja: "O que o Bento vende e compra",
+		saque: "O que sai de cada carro, cabana e baú", abrigos: "Andares, senhas e bosses", cavalo: "Confiança, doma, cela e galope", pickup: "Velocidade, carga e caçamba", bote: "Cais, tanque e canais do pântano", missoes: "História principal e serviços", moradores: "Quem vive na vila", loja: "O que o Bento vende e compra",
 		circuitos: "Experiência e os 35 circuitos", raridades: "Bônus, chips, implantes e relíquias", controles: "Teclas e comandos dos terminais", coop: "O que é do grupo e o que é de cada um", novidades: "O que entrou no jogo", futuro: "Ideias anotadas para depois",
 	};
 
@@ -139,7 +139,7 @@
 		},
 
 		regioes: () => `<h1>Regiões e lugares</h1><p>${rico("O mapa tem {mapa_km} km de lado: uma ilha central com quatro regiões, da mais calma no sul à mais perigosa no norte, e {ilhas} ilhas menores em volta. As ilhas menores ainda não são alcançáveis a pé. O traçado muda a cada mundo novo, a ordem das regiões não.")}</p>
-			<figure class="mapa"><img src="fotos/mapa.webp" alt="Mapa do arquipélago desenhado à mão, com as quatro regiões, rios, estradas e dez ilhas menores" width="850" height="856" loading="lazy"><figcaption>O mapa da tecla M, todo explorado. No jogo ele começa em branco.</figcaption></figure>
+			<figure class="mapa"><img src="fotos/mapa.webp" alt="Mapa do arquipélago desenhado à mão, com as quatro regiões, rios, canais do pântano, estradas e dez ilhas menores" width="902" height="902" loading="lazy"><figcaption>O mapa da tecla M, todo explorado. No jogo ele começa em branco.</figcaption></figure>
 			${["forest_meadow", "toxic_swamp", "snowy_mountain", "machine_graveyard"].map(id => { const b = W.biomas.find(x => x.id === id), r = T.regioes[id]; return `<h2>${r.tier}. ${e(b.nome)}</h2><div class="lugar"><img src="fotos/${r.foto}.webp" alt="${e(b.nome)}" width="1280" height="720" loading="lazy"><div><p>${rico(r.texto)}</p><dl><dt>De dia</dt><dd class="num">${b.dia} °C</dd><dt>À noite</dt><dd class="num">${b.noite} °C</dd></dl><h3>Quem mora aqui</h3><p>${b.bichos.map(x => lkBicho(bicho.has(x[0]) ? x[0] : x[1])).join(", ")}${id === "forest_meadow" ? `, ${lkBicho("scavenger_bat")}, ${lkBicho("scavenger_archer")}` : ""}</p></div></div>`; }).join("")}
 			<h2>Lugares</h2>${T.lugares.map(l => `<div class="lugar"><img src="fotos/${l.foto}.webp" alt="${e(l.nome)}" width="1280" height="720" loading="lazy"><div><h3>${e(l.nome)}</h3><p>${rico(l.texto)}</p></div></div>`).join("")}`,
 

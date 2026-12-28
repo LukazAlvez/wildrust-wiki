@@ -139,7 +139,8 @@ window.WIKI = {
 		{"id":"herb_broth","nome":"Caldo de Ervas","desc":"Caldo de carne com erva medicinal. Por 8 minutos a vida volta aos poucos.","grupo":"comida","efeitos":["Comida +24","Água +22","Vida +10","Calor +14"],"peso":0.6,"pilha":5,"tamanho":[1,2]},
 		{"id":"group_meal","nome":"Refeição do Grupo","desc":"Panela cheia para dividir. Sirva perto de uma fogueira acesa: todos em volta comem e ganham um pouco de cada bônus.","grupo":"comida","efeitos":["Comida +34","Água +10","Vida +4","Calor +14"],"peso":2.2,"pilha":2,"tamanho":[2,2]},
 		{"id":"rope","nome":"Corda","desc":"Serve para laçar e domar um cavalo selvagem que já confia em você. Também vai na cela.","grupo":"materiais","efeitos":[],"peso":0.4,"pilha":5,"tamanho":[1,1]},
-		{"id":"saddle","nome":"Cela","desc":"Ponha em um cavalo domado para poder montar. Dá para tirar e usar em outro.","grupo":"materiais","efeitos":[],"peso":3.5,"pilha":1,"tamanho":[2,2]}
+		{"id":"saddle","nome":"Cela","desc":"Ponha em um cavalo domado para poder montar. Dá para tirar e usar em outro.","grupo":"materiais","efeitos":[],"peso":3.5,"pilha":1,"tamanho":[2,2]},
+		{"id":"gasoline","nome":"Galão de Gasolina","desc":"Combustível para o motor do bote: cada galão enche meio tanque. Só se acha nas bombas dos postos de gasolina.","grupo":"materiais","efeitos":[],"peso":4.0,"pilha":2,"tamanho":[2,2]}
 	],
 	"armas": [
 		{"id":"stone_knife","tier":1,"longe":false,"maos":1,"folego":7,"dano":20},
@@ -401,6 +402,7 @@ window.WIKI = {
 		{"id":"chest","nome":"Baú dos acampamentos da mata","grupo":"catadores","volta":60,"itens":[["scrap_metal",5,9,1.0],["electronics",1,3,1.0],["gun_parts",1,2,0.8],["shell_12",2,5,0.7],["anti_rad",1,1,0.6],["bp_modules",1,1,0.35],["bunker_card_12",1,1,1.0],["revolver_38",1,1,0.35]]},
 		{"id":"mill","nome":"Bancadas da Serraria","grupo":"catadores","volta":30,"itens":[["scrap_metal",2,5,1.0],["plant_fiber",1,3,0.6],["charcoal",1,3,0.6],["bandage",1,2,0.5],["electronics",1,1,0.4],["screwdriver",1,1,0.2],["flashlight",1,1,0.15]]},
 		{"id":"serrote_chest","nome":"Baú do Serrote","grupo":"catadores","volta":-1,"itens":[["scrap_metal",10,14,1.0],["electronics",3,5,1.0],["robot_piston",1,2,1.0],["double_shotgun",1,1,1.0],["shell_12",5,9,1.0],["bp_steel",1,1,1.0],["power_cell",1,2,1.0]]},
+		{"id":"gas_pump","nome":"Bombas dos postos de gasolina","grupo":"cidade","volta":60,"itens":[["gasoline",1,2,1.0]]},
 		{"id":"city_home","nome":"Casas da cidade e das vilas abandonadas","grupo":"cidade","volta":60,"itens":[["bandage",1,2,0.6],["canteen_empty",1,1,0.25],["plant_fiber",2,4,0.8],["scrap_metal",1,3,0.8],["wild_berries",2,4,0.35],["flashlight",1,1,0.12],["screwdriver",1,1,0.2],["ammo_38",2,4,0.2],["canvas_coat",1,1,0.05],["shemagh",1,1,0.05],["ranger_coat",1,1,0.02],["camping_backpack",1,1,0.03]]},
 		{"id":"city_kitchen","nome":"Cozinhas da cidade e das vilas abandonadas","grupo":"cidade","volta":60,"itens":[["seed_potato",1,2,0.35],["seed_pepper",1,2,0.35],["seed_herb",1,1,0.25],["canteen_empty",1,1,0.25],["scrap_metal",1,3,0.8],["wild_berries",2,4,0.35],["bandage",1,1,0.3],["charcoal",1,2,0.3]]},
 		{"id":"city_market","nome":"Mercado da cidade","grupo":"cidade","volta":60,"itens":[["cooked_meat",1,2,0.4],["canteen_clean",1,1,0.35],["scrap_metal",1,3,0.9],["plant_fiber",1,3,0.7],["charcoal",1,3,0.4],["nail_bat",1,1,0.08]]},
@@ -620,6 +622,15 @@ window.WIKI = {
 	"rad_dano": 2,
 	"rad_dano_max": 6,
 	"rad_pantano": 2.4,
+	"rad_agua": 7,
+	"rad_agua_funda": 14,
+	"bote_kmh": 29,
+	"bote_remo": 5,
+	"bote_km": 10.0,
+	"bote_galao": 50,
+	"bote_inicio": 12,
+	"bote_volta": 10,
+	"canais": 4,
 	"rad_mascara": 95,
 	"peso_leve": 25,
 	"peso_max": 50,
@@ -682,7 +693,7 @@ window.WIKI = {
 	"quebra_carne": 35,
 	"quebra_duro": 60,
 	"explosao": 34,
-	"itens": 139,
+	"itens": 140,
 	"receitas": 89,
 	"criaturas": 18
 }
