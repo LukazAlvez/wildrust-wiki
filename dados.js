@@ -666,6 +666,7 @@ window.WIKI = {
 	"rad_pantano": 2.4,
 	"rad_agua": 7,
 	"rad_agua_funda": 14,
+	"bote_cheio": 10,
 	"bote_kmh": 29,
 	"bote_remo": 5,
 	"bote_km": 10.0,
