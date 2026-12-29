@@ -83,7 +83,7 @@
 	const MENU = [
 		["Começar", [["inicio", "Início"], ["historia", "História"], ["sobrevivencia", "Sobrevivência"], ["mata", "A mata"], ["horta", "Horta e cozinha"], ["roupas", "Roupas e mochilas"], ["controles", "Controles"], ["coop", "Jogar em grupo"]]],
 		["Equipamento", [["itens", "Itens"], ["armas", "Armas"], ["armaduras", "Armaduras"], ["receitas", "Receitas"], ["construcao", "Construção"]]],
-		["Mundo", [["regioes", "Regiões e lugares"], ["criaturas", "Criaturas"], ["saque", "Onde achar"], ["abrigos", "Abrigos"], ["cavalo", "Cavalo"], ["pickup", "Pickup elétrica"], ["bote", "Bote a gasolina"]]],
+		["Mundo", [["regioes", "Regiões e lugares"], ["criaturas", "Criaturas"], ["saque", "Onde achar"], ["abrigos", "Abrigos"], ["cavalo", "Cavalo"], ["pickup", "Pickup elétrica"], ["carro", "Carro velho"], ["bote", "Bote a gasolina"]]],
 		["Vila", [["missoes", "Missões"], ["moradores", "Moradores"], ["loja", "Loja do Bento"]]],
 		["Personagem", [["circuitos", "Níveis e circuitos"], ["raridades", "Raridades e chips"]]],
 		["O projeto", [["novidades", "Novidades"], ["futuro", "Ainda não está no jogo"]]],
@@ -91,7 +91,7 @@
 	const SOBRE = {
 		historia: "A guerra, o abrigo e a noite da porta", sobrevivencia: "Fome, sede, fôlego, frio, radiação, peso e luz", mata: "Trechos da floresta, bichos e cogumelos", horta: "Plantar, regar, cercar e cozinhar na panela", roupas: "Sobretudos, poncho e roupa tática com bônus", itens: `${V.itens} itens, com onde achar e para que servem`, armas: "Dano, alcance, recarga e tiers",
 		armaduras: "Defesa, encaixes e módulos", receitas: `${V.receitas} receitas e todos os consertos`, construcao: "Peças da base e o que cada uma faz", regioes: "O mapa, os quatro biomas e os lugares", criaturas: `${V.criaturas} criaturas, com golpes e saque`,
-		saque: "O que sai de cada carro, cabana e baú", abrigos: "Andares, senhas e bosses", cavalo: "Confiança, doma, cela e galope", pickup: "Velocidade, carga e caçamba", bote: "Cais, tanque e canais do pântano", missoes: "História principal e serviços", moradores: "Quem vive na vila", loja: "O que o Bento vende e compra",
+		saque: "O que sai de cada carro, cabana e baú", abrigos: "Andares, senhas e bosses", cavalo: "Confiança, doma, cela e galope", pickup: "Velocidade, carga e caçamba", carro: "Peças, montagem e gasolina", bote: "Cais, tanque e canais do pântano", missoes: "História principal e serviços", moradores: "Quem vive na vila", loja: "O que o Bento vende e compra",
 		circuitos: "Experiência e os 35 circuitos", raridades: "Bônus, chips, implantes e relíquias", controles: "Teclas e comandos dos terminais", coop: "O que é do grupo e o que é de cada um", novidades: "O que entrou no jogo", futuro: "Ideias anotadas para depois",
 	};
 

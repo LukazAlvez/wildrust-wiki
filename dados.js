@@ -159,7 +159,12 @@ window.WIKI = {
 		{"id":"group_meal","nome":"Refeição do Grupo","desc":"Panela cheia para dividir. Sirva perto de uma fogueira acesa: todos em volta comem e ganham um pouco de cada bônus.","grupo":"comida","efeitos":["Comida +34","Água +10","Vida +4","Calor +14"],"peso":2.2,"pilha":2,"tamanho":[2,2]},
 		{"id":"rope","nome":"Corda","desc":"Serve para laçar e domar um cavalo selvagem que já confia em você. Também vai na cela.","grupo":"materiais","efeitos":[],"peso":0.4,"pilha":5,"tamanho":[1,1]},
 		{"id":"saddle","nome":"Cela","desc":"Ponha em um cavalo domado para poder montar. Dá para tirar e usar em outro.","grupo":"materiais","efeitos":[],"peso":3.5,"pilha":1,"tamanho":[2,2]},
-		{"id":"gasoline","nome":"Galão de Gasolina","desc":"Combustível para o motor do bote: cada galão enche meio tanque. Só se acha nas bombas dos postos de gasolina.","grupo":"materiais","efeitos":[],"peso":4.0,"pilha":2,"tamanho":[2,2]}
+		{"id":"gasoline","nome":"Galão de Gasolina","desc":"Combustível para o motor do bote e para o carro velho. Um galão enche meio tanque do bote e um terço do tanque do carro. Só se acha nas bombas dos postos de gasolina.","grupo":"materiais","efeitos":[],"peso":4.0,"pilha":2,"tamanho":[2,2]},
+		{"id":"car_wheel","nome":"Roda","desc":"Roda de aço com pneu gasto. Serve no carro velho, em qualquer um dos quatro cantos. É instalada com uma Chave de Fenda.","grupo":"materiais","efeitos":[],"peso":9.0,"pilha":1,"tamanho":[3,3]},
+		{"id":"car_battery","nome":"Bateria Automotiva","desc":"Bateria de 12 volts. Sem ela o carro velho não dá partida nem acende os faróis. É instalada com uma Chave de Fenda.","grupo":"materiais","efeitos":[],"peso":7.0,"pilha":1,"tamanho":[2,2]},
+		{"id":"car_headlight","nome":"Farol","desc":"Farol quadrado do carro velho. Cabe dos dois lados. É instalado com uma Chave de Fenda.","grupo":"materiais","efeitos":[],"peso":1.2,"pilha":1,"tamanho":[2,2]},
+		{"id":"car_door","nome":"Porta de Carro","desc":"Porta com vidro, forro e retrovisor. Serve em qualquer lado do carro velho. É instalada com uma Chave de Fenda.","grupo":"materiais","efeitos":[],"peso":11.0,"pilha":1,"tamanho":[3,4]},
+		{"id":"car_seat","nome":"Banco de Carro","desc":"Banco de courvin rachado. Sem o do motorista ninguém dirige; os outros levam passageiros. É instalado com uma Chave de Fenda.","grupo":"materiais","efeitos":[],"peso":8.0,"pilha":1,"tamanho":[3,3]}
 	],
 	"armas": [
 		{"id":"stone_knife","tier":1,"longe":false,"maos":1,"folego":7,"dano":20},
@@ -452,10 +457,10 @@ window.WIKI = {
 		{"id":"city_office","nome":"Escritórios da cidade","grupo":"cidade","volta":60,"itens":[["electronics",1,3,1.0],["scrap_metal",1,3,0.7],["power_cell",1,1,0.15],["bp_modules",1,1,0.06]]},
 		{"id":"city_guard","nome":"Armários da guarda da cidade","grupo":"cidade","volta":60,"itens":[["ammo_38",3,6,0.9],["shell_12",2,4,0.5],["gun_parts",1,1,0.5],["spent_casing",2,6,0.7],["revolver_38",1,1,0.08],["tactical_cap",1,1,0.08],["tactical_pants",1,1,0.06],["camo_jacket",1,1,0.1],["camo_pants",1,1,0.1],["army_beret",1,1,0.1],["balaclava",1,1,0.1],["army_greatcoat",1,1,0.06]]},
 		{"id":"city_armory","nome":"Baú do paiol da guarda","grupo":"cidade","volta":60,"itens":[["shell_12",3,6,1.0],["gun_parts",1,2,1.0],["military_parts",1,2,0.6],["ammo_762",2,4,0.5],["bp_steel",1,1,0.15],["double_shotgun",1,1,0.12],["military_boots",1,1,0.12],["tactical_jacket",1,1,0.12],["military_backpack",1,1,0.12]]},
-		{"id":"city_garage","nome":"Postos de gasolina","grupo":"cidade","volta":60,"itens":[["scrap_metal",2,5,1.0],["electronics",1,2,0.5],["screwdriver",1,1,0.25],["charcoal",1,3,0.4],["scavenger_backpack",1,1,0.06]]},
+		{"id":"city_garage","nome":"Postos de gasolina","grupo":"cidade","volta":60,"itens":[["scrap_metal",2,5,1.0],["electronics",1,2,0.5],["screwdriver",1,1,0.25],["charcoal",1,3,0.4],["scavenger_backpack",1,1,0.06],["car_wheel",1,1,0.28],["car_battery",1,1,0.18],["car_headlight",1,1,0.22],["car_door",1,1,0.18],["car_seat",1,1,0.16]]},
 		{"id":"ruin_burnt","nome":"Baú da casa queimada","grupo":"ruinas","volta":60,"itens":[["charcoal",2,5,1.0],["scrap_metal",1,3,0.7],["bandage",1,1,0.3],["revolver_38",1,1,0.06],["ammo_38",2,4,0.4],["ranger_coat",1,1,0.06],["shemagh",1,1,0.1]]},
-		{"id":"ruin_barn","nome":"Celeiro da fazenda","grupo":"ruinas","volta":60,"itens":[["plant_fiber",3,6,1.0],["seed_potato",1,3,0.55],["seed_pepper",1,2,0.45],["scrap_metal",1,3,0.6],["nail_bat",1,1,0.1],["rain_poncho",1,1,0.12],["rubber_boots",1,1,0.1],["flannel_shirt",1,1,0.1],["patched_pants",1,1,0.1]]},
-		{"id":"ruin_tractor","nome":"Trator da fazenda","grupo":"ruinas","volta":60,"itens":[["scrap_metal",3,6,1.0],["electronics",1,1,0.5],["screwdriver",1,1,0.2],["charcoal",1,2,0.3]]},
+		{"id":"ruin_barn","nome":"Celeiro da fazenda","grupo":"ruinas","volta":60,"itens":[["plant_fiber",3,6,1.0],["seed_potato",1,3,0.55],["seed_pepper",1,2,0.45],["scrap_metal",1,3,0.6],["nail_bat",1,1,0.1],["rain_poncho",1,1,0.12],["rubber_boots",1,1,0.1],["flannel_shirt",1,1,0.1],["patched_pants",1,1,0.1],["car_wheel",1,1,0.28],["car_door",1,1,0.22],["car_seat",1,1,0.22],["car_headlight",1,1,0.2],["car_battery",1,1,0.16]]},
+		{"id":"ruin_tractor","nome":"Trator da fazenda","grupo":"ruinas","volta":60,"itens":[["scrap_metal",3,6,1.0],["electronics",1,1,0.5],["screwdriver",1,1,0.2],["charcoal",1,2,0.3],["car_battery",1,1,0.35],["car_headlight",1,1,0.3],["car_seat",1,1,0.15]]},
 		{"id":"ruin_heli","nome":"Helicóptero caído","grupo":"ruinas","volta":60,"itens":[["military_parts",1,2,0.8],["electronics",1,3,1.0],["ammo_762",2,5,0.6],["bandage",1,2,0.6],["scrap_metal",2,4,1.0],["military_boots",1,1,0.06],["tactical_jacket",1,1,0.1],["tactical_pants",1,1,0.08],["tactical_cap",1,1,0.08],["military_backpack",1,1,0.1]]},
 		{"id":"ruin_bus","nome":"Ônibus tombado","grupo":"ruinas","volta":60,"itens":[["scrap_metal",2,5,1.0],["bandage",1,1,0.4],["canteen_empty",1,1,0.35],["flashlight",1,1,0.1],["plant_fiber",1,3,0.5],["ammo_38",1,3,0.25],["canvas_coat",1,1,0.08],["rain_poncho",1,1,0.08],["ranger_coat",1,1,0.04],["camping_backpack",1,1,0.08],["hoodie",1,1,0.08],["jeans",1,1,0.08],["wool_beanie",1,1,0.08],["sneakers",1,1,0.08]]},
 		{"id":"ruin_cargo","nome":"Avião cargueiro","grupo":"ruinas","volta":60,"itens":[["canteen_clean",1,1,0.5],["cooked_meat",1,1,0.25],["anti_rad",1,1,0.35],["electronics",1,2,0.7],["scrap_metal",2,4,1.0],["shell_12",1,3,0.35],["gun_parts",1,1,0.25]]},
@@ -699,6 +704,11 @@ window.WIKI = {
 	"mapa_km": 7.1,
 	"ilhas": 10,
 	"jogadores": 4,
+	"carro_kmh": 59,
+	"carro_mato": 31,
+	"carro_lama": 14,
+	"carro_km": 6.0,
+	"carro_galao": 35,
 	"cavalos": 9,
 	"cavalo_susto": 12,
 	"cavalo_queda": 70,
@@ -737,7 +747,7 @@ window.WIKI = {
 	"quebra_carne": 35,
 	"quebra_duro": 60,
 	"explosao": 34,
-	"itens": 159,
+	"itens": 164,
 	"receitas": 91,
 	"criaturas": 18
 }
