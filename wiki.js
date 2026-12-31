@@ -86,13 +86,13 @@
 		["Mundo", [["regioes", "Regiões e lugares"], ["criaturas", "Criaturas"], ["saque", "Onde achar"], ["abrigos", "Abrigos"], ["cavalo", "Cavalo"], ["pickup", "Pickup elétrica"], ["carro", "Carro velho"], ["bote", "Bote a gasolina"]]],
 		["Vila", [["missoes", "Missões"], ["moradores", "Moradores"], ["loja", "Loja do Bento"]]],
 		["Personagem", [["circuitos", "Níveis e circuitos"], ["raridades", "Raridades e chips"]]],
-		["O projeto", [["novidades", "Novidades"], ["futuro", "Ainda não está no jogo"]]],
+		["O projeto", [["novidades", "Novidades"], ["apoiar", "Apoiar o projeto"], ["futuro", "Ainda não está no jogo"]]],
 	];
 	const SOBRE = {
 		historia: "A guerra, o abrigo e a noite da porta", sobrevivencia: "Fome, sede, fôlego, frio, radiação, peso e luz", mata: "Trechos da floresta, bichos e cogumelos", horta: "Plantar, regar, cercar e cozinhar na panela", roupas: "Sobretudos, poncho e roupa tática com bônus", itens: `${V.itens} itens, com onde achar e para que servem`, armas: "Dano, alcance, recarga e tiers",
 		armaduras: "Defesa, encaixes e módulos", receitas: `${V.receitas} receitas e todos os consertos`, construcao: "Peças da base e o que cada uma faz", regioes: "O mapa, os quatro biomas e os lugares", criaturas: `${V.criaturas} criaturas, com golpes e saque`,
 		saque: "O que sai de cada carro, cabana e baú", abrigos: "Andares, senhas e bosses", cavalo: "Confiança, doma, cela e galope", pickup: "Velocidade, carga e caçamba", carro: "Peças, montagem e gasolina", bote: "Cais, tanque e canais do pântano", missoes: "História principal e serviços", moradores: "Quem vive na vila", loja: "O que o Bento vende e compra",
-		circuitos: "Experiência e os 35 circuitos", raridades: "Bônus, chips, implantes e relíquias", controles: "Teclas e comandos dos terminais", coop: "O que é do grupo e o que é de cada um", novidades: "O que entrou no jogo", futuro: "Ideias anotadas para depois",
+		circuitos: "Experiência e os 35 circuitos", raridades: "Bônus, chips, implantes e relíquias", controles: "Teclas e comandos dos terminais", coop: "O que é do grupo e o que é de cada um", novidades: "O que entrou no jogo", apoiar: "Apoio opcional pelo LivePix", futuro: "Ideias anotadas para depois",
 	};
 
 	const paginas = {
@@ -105,11 +105,25 @@
 				<div class="acoes">
 					<a class="botao-primario" href="https://github.com/LukazAlvez/wildrust-versoes/raw/main/Wildrust.zip">Baixar para Windows (.zip)</a>
 					<a class="botao-sec" href="https://github.com/LukazAlvez/wildrust-versoes" target="_blank" rel="noopener">Ver no GitHub</a>
+					<a class="botao-sec" href="#apoiar">Apoiar o projeto</a>
 				</div>
 			</section>
 			<h2>Primeiros passos</h2><ol>${T.comeco.map(p => `<li>${rico(p)}</li>`).join("")}</ol>
 			<h2>Tudo na wiki</h2><ul class="secoes">${MENU.flatMap(g => g[1]).filter(p => SOBRE[p[0]]).map(([id, nome]) => `<li><a href="#${id}"><b>${e(nome)}</b>${e(SOBRE[id])}</a></li>`).join("")}</ul>
 			<h2>Novidades</h2><h3>${e(T.novidades[0][0])}</h3><ul>${T.novidades[0][1].map(x => `<li>${rico(x)}</li>`).join("")}</ul><p><a href="#novidades">Ver todas as novidades</a></p>`,
+
+		apoiar: () => `<h1>Apoiar o projeto</h1>
+			<p><strong>Wildrust</strong> (nome provisório) é um jogo gratuito e feito de forma independente. Se você está curtindo jogar e quiser ajudar a manter o desenvolvimento vivo, qualquer apoio faz diferença.</p>
+			<section class="download" aria-label="Apoiar pelo LivePix">
+				<div>
+					<h2>Apoiar pelo LivePix</h2>
+					<p>Contribuição avulsa e 100% opcional via Pix, sem precisar criar conta. Não dá vantagem dentro do jogo: é só uma força para continuar criando.</p>
+				</div>
+				<div class="acoes">
+					<a class="botao-primario" href="https://livepix.gg/wildrust" target="_blank" rel="noopener">Apoiar no LivePix</a>
+				</div>
+			</section>
+			<p class="fraco">Link direto: <a href="https://livepix.gg/wildrust" target="_blank" rel="noopener">livepix.gg/wildrust</a>. Você também encontra essa opção no menu inicial do jogo.</p>`,
 
 		itens: () => `<h1>Itens</h1>${filtro([["", "Todos"], ...GRUPOS])}${GRUPOS.map(([g, nome]) => `<section data-g="${g}"><h2>${e(nome)}</h2><ul class="grade">${W.itens.filter(i => i.grupo === g).map(cartao).join("")}</ul></section>`).join("")}`,
 
@@ -254,7 +268,7 @@
 		if (rota === "conteudo") return main.focus();
 		const pagina = porUrl.get(rota) || (Object.hasOwn(paginas, rota) ? paginas[rota] : null);
 		main.innerHTML = (pagina ? pagina() : `<h1>Página não encontrada</h1><p>Este endereço não existe na wiki. Use a busca ou volte ao <a href="#inicio">início</a>.</p>`)
-			+ `<footer>Os números desta wiki saem direto dos dados do jogo. Última novidade registrada: ${e(T.novidades[0][0])}. · <a href="https://github.com/LukazAlvez/wildrust-versoes" target="_blank" rel="noopener">Baixar no GitHub</a></footer>`;
+			+ `<footer>Os números desta wiki saem direto dos dados do jogo. Última novidade registrada: ${e(T.novidades[0][0])}. · <a href="https://github.com/LukazAlvez/wildrust-versoes" target="_blank" rel="noopener">Baixar no GitHub</a> · <a href="#apoiar">Apoiar o projeto</a></footer>`;
 		const atual = PAI[rota.split("-")[0]] || rota;
 		for (const a of menu.querySelectorAll("a")) a.getAttribute("href") === "#" + atual ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
 		mostrarMenu(false);
