@@ -31,6 +31,10 @@ main:focus { outline: none; }
 #achados small { margin-left: auto; color: var(--fraco); font-size: 14px; }
 #achados .vazio { padding: 10px; color: var(--fraco); }
 #abrir-menu { display: none; height: 44px; padding: 0 16px; font: 600 16px "IBM Plex Sans", sans-serif; color: var(--texto); background: var(--painel-2); border: 1px solid #7b6a5d; border-radius: 4px; }
+.baixar, .botao-primario { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; font: 600 16px "IBM Plex Sans", sans-serif; color: #1a120a; background: var(--lampiao); border-radius: 4px; text-decoration: none; white-space: nowrap; }
+.baixar:hover, .botao-primario:hover { background: #f6c478; color: #1a120a; }
+.botao-sec { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; font: 600 16px "IBM Plex Sans", sans-serif; color: var(--texto); background: var(--painel-2); border: 1px solid #7b6a5d; border-radius: 4px; text-decoration: none; white-space: nowrap; }
+.botao-sec:hover { background: #3a3029; color: var(--texto); }
 
 /* Corpo */
 .corpo { display: grid; grid-template-columns: 220px minmax(0, 1fr); max-width: 1320px; margin: 0 auto; }
@@ -56,6 +60,10 @@ main li { margin-bottom: 6px; }
 .abertura div { position: absolute; inset: auto 0 0; padding: 72px 32px 22px; background: linear-gradient(transparent, rgba(16, 11, 9, .92) 62%); }
 .abertura h1 { font-size: 52px; margin-bottom: 8px; }
 .abertura p { margin: 0; font-size: 17px; }
+.download { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin: 0 0 28px; padding: 20px 24px; background: var(--painel); border-left: 4px solid var(--lampiao); border-radius: 4px; }
+.download h2 { margin: 0 0 6px; }
+.download p { margin: 0; color: var(--fraco); }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 figure { margin: 0 0 24px; }
 figure img { width: 100%; border-radius: 4px; }
 figcaption { margin-top: 6px; color: var(--fraco); font-size: 14px; }
@@ -142,6 +150,8 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--linha)
 	.topo { flex-wrap: wrap; gap: 8px 12px; padding: 8px 16px 10px; }
 	.marca { flex: 1; line-height: 44px; }
 	.busca { order: 3; flex: 1 0 100%; max-width: none; }
+	.baixar { padding: 0 12px; font-size: 15px; }
+	.download { padding: 16px; }
 	html { scroll-padding-top: 130px; }
 	main { padding: 20px 16px 64px; }
 	h1 { font-size: 36px; }

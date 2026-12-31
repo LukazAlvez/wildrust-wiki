@@ -97,6 +97,16 @@
 
 	const paginas = {
 		inicio: () => `<div class="abertura"><img src="fotos/vila.webp" alt="Vila do Cais ao anoitecer, com lampiões acesos, fogueira e barracas na areia" width="1280" height="720"><div><h1>Wiki do jogo</h1><p>${rico(T.resumo)}</p></div></div>
+			<section class="download" aria-label="Download do jogo">
+				<div>
+					<h2>Baixar o jogo</h2>
+					<p>Versão pronta para Windows. Extraia a pasta inteira e abra o executável do jogo. Quando sair novidade, o menu inicial avisa para atualizar.</p>
+				</div>
+				<div class="acoes">
+					<a class="botao-primario" href="https://github.com/LukazAlvez/wildrust-versoes/raw/main/Wildrust.zip">Baixar para Windows (.zip)</a>
+					<a class="botao-sec" href="https://github.com/LukazAlvez/wildrust-versoes" target="_blank" rel="noopener">Ver no GitHub</a>
+				</div>
+			</section>
 			<h2>Primeiros passos</h2><ol>${T.comeco.map(p => `<li>${rico(p)}</li>`).join("")}</ol>
 			<h2>Tudo na wiki</h2><ul class="secoes">${MENU.flatMap(g => g[1]).filter(p => SOBRE[p[0]]).map(([id, nome]) => `<li><a href="#${id}"><b>${e(nome)}</b>${e(SOBRE[id])}</a></li>`).join("")}</ul>
 			<h2>Novidades</h2><h3>${e(T.novidades[0][0])}</h3><ul>${T.novidades[0][1].map(x => `<li>${rico(x)}</li>`).join("")}</ul><p><a href="#novidades">Ver todas as novidades</a></p>`,
@@ -244,7 +254,7 @@
 		if (rota === "conteudo") return main.focus();
 		const pagina = porUrl.get(rota) || (Object.hasOwn(paginas, rota) ? paginas[rota] : null);
 		main.innerHTML = (pagina ? pagina() : `<h1>Página não encontrada</h1><p>Este endereço não existe na wiki. Use a busca ou volte ao <a href="#inicio">início</a>.</p>`)
-			+ `<footer>Os números desta wiki saem direto dos dados do jogo. Última novidade registrada: ${e(T.novidades[0][0])}.</footer>`;
+			+ `<footer>Os números desta wiki saem direto dos dados do jogo. Última novidade registrada: ${e(T.novidades[0][0])}. · <a href="https://github.com/LukazAlvez/wildrust-versoes" target="_blank" rel="noopener">Baixar no GitHub</a></footer>`;
 		const atual = PAI[rota.split("-")[0]] || rota;
 		for (const a of menu.querySelectorAll("a")) a.getAttribute("href") === "#" + atual ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
 		mostrarMenu(false);
