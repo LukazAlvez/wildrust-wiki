@@ -96,7 +96,7 @@
 	};
 
 	const paginas = {
-		inicio: () => `<div class="abertura"><img src="fotos/vila.webp" alt="Vila do Cais ao anoitecer, com lampiões acesos, fogueira e barracas na areia" width="1280" height="720"><div><h1>Wiki do jogo</h1><p>${rico(T.resumo)}</p></div></div>
+		inicio: () => `<div class="abertura"><img src="fotos/vila.webp" alt="Vila do Cais ao anoitecer, com lampiões acesos, fogueira e barracas na areia" width="1280" height="720"><div><h1>Wildrust <span class="provisorio">(nome provisório)</span></h1><p>${rico(T.resumo)}</p></div></div>
 			<section class="download" aria-label="Download do jogo">
 				<div>
 					<h2>Baixar o jogo</h2>
