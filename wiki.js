@@ -55,7 +55,7 @@
 	}
 	const tabReceitas = lista => tabela([
 		["Resultado", r => lkItem(r.sai, r.n > 1 ? r.n : "") + (r.nome ? `<div class="fraco">${e(r.nome)}</div>` : "")],
-		["Material", r => custo(r.custo) + (r.molde ? `<div class="fraco">Usa o molde, que gasta e não some: <a href="#item-${url(r.molde)}">${e(nomeItem(r.molde))}</a></div>` : "")],
+		["Material", r => custo(r.custo) + (r.molde ? `<div class="fraco">${r.molde.startsWith("mold_") ? "Usa o molde, que gasta e não some" : "Precisa ter na mochila, e não some"}: <a href="#item-${url(r.molde)}">${e(nomeItem(r.molde))}</a></div>` : "")],
 		["Onde", r => e(LOCAL[r.onde])],
 		["Tempo", r => n(r.tempo) + " s", 1],
 		["Projeto", r => r.projeto ? `<a href="#item-bp-${url(r.projeto)}">${e(projeto.get(r.projeto).nome)}</a>` : ""],
