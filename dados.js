@@ -474,7 +474,7 @@ window.WIKI = {
 		{"id":"furnace","nome":"Fornalha","desc":"Acesa com lenha, faz carvão, derrete sucata e minério e enche os moldes. Também aquece.","vida":260,"custo":[["stone_chunk",14],["scrap_metal",3]]},
 		{"id":"anvil","nome":"Bigorna","desc":"Termina as peças que saem do molde e monta o exotraje.","vida":300,"custo":[["scrap_metal",10],["wood_log",2]]},
 		{"id":"chest","nome":"Baú","desc":"Guarda 12 itens, compartilhado com o grupo.","vida":200,"custo":[["wood_log",6]]},
-		{"id":"bedroll","nome":"Saco de Dormir","desc":"Define onde você volta depois de cair.","vida":60,"custo":[["animal_hide",2],["plant_fiber",4]]},
+		{"id":"bedroll","nome":"Saco de Dormir","desc":"Define onde você volta depois de cair. À noite, com todos os jogadores dormindo, o jogo avança para a manhã.","vida":60,"custo":[["animal_hide",2],["plant_fiber",4]]},
 		{"id":"floor","nome":"Piso","desc":"Base nivelada para paredes e móveis.","vida":260,"custo":[["wood_log",2]]},
 		{"id":"wall","nome":"Parede","desc":"Parede de toras.","vida":240,"custo":[["wood_log",3]]},
 		{"id":"window","nome":"Janela","desc":"Parede com abertura para vigiar e atirar.","vida":200,"custo":[["wood_log",3]]},
